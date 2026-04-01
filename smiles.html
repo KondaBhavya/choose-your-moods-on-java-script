@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mood Selector</title>
+
+<style>
+body{
+    background-color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    margin-top: 50px;
+}
+
+button{
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#happy{
+    background-color: yellow;
+    color:black;
+}
+
+#sad{
+    background-color: blue;
+    color:black;
+}
+#angry{
+    background-color: red;
+    color: black;
+}
+#relaxed{
+    background-color: green;
+    color:black;
+}
+#message{
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Choose your mood</h1>
+
+<button id="happy" onclick="happyMood()">Happy</button>
+<button id="sad" onclick="sadMood()">Sad</button>
+<button id="angry" onclick="angryMood()">Angry</button>
+<button id="relaxed" onclick="relaxedMood()">Relaxed</button>
+
+<p id="message"></p>
+
+<script>
+function happyMood(){
+    document.body.style.backgroundColor = "yellow";
+    document.getElementById("message").innerText = 
+    "Yay! Keep smiling";
+}
+
+function sadMood(){
+    document.body.style.backgroundColor = "blue";
+    document.getElementById("message").innerText = 
+    "It's okay to feel sad sometimes.., come back soon ";
+}
+function angryMood(){
+    document.body.style.backgroundColor= "Red";
+    document.getElementById("message").innerText = 
+    "Calm down don't be angry";
+}
+function relaxedMood(){
+    document.body.style.backgroundColor = "green";
+    document.getElementById("message").innerText = 
+    "Stay calm and relaxed ";
+}
+</script>
+
+</body>
+</html>
